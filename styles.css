@@ -139,3 +139,54 @@ a { text-decoration: none; color: inherit; }
   .hamburger { display: block; }
   .slide h1 { font-size: 1.65rem; }
 }
+.slide {
+  position: relative;
+  overflow: hidden;
+}
+
+.slide-1,
+.slide-2,
+.slide-3 {
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+}
+
+.slide-1 {
+  background-image: url("assets/slide1.png") !important;
+  background-position: center 18% !important;
+}
+
+.slide-2 {
+  background-image: url("assets/slide2.png") !important;
+  background-position: center 18% !important;
+}
+
+.slide-3 {
+  background-image: url("assets/slide3.png") !important;
+  background-position: center 18% !important;
+}
+
+/* Keep headline, subtext, and button in a compact bottom strip */
+.slide .slide-content,
+.slide > div {
+  position: relative;
+  z-index: 2;
+  margin-top: auto;
+  width: 100%;
+  max-width: 100%;
+  padding: 16px 24px 22px;
+  background: linear-gradient(0deg, rgba(0, 29, 74, 0.92) 0%, rgba(0, 29, 74, 0.72) 72%, rgba(0, 29, 74, 0) 100%);
+}
+
+.slide h1,
+.slide h2 {
+  font-size: 24px;
+  line-height: 1.15;
+  margin-bottom: 4px;
+}
+
+.slide p {
+  font-size: 13px;
+  margin-bottom: 10px;
+  max-width: 68ch;
+}
