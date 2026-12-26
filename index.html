@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prime Financial Solution | Loans, Credit Cards & Financial Advisory</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <span>Fast Approvals in Ambernath & Thane  |  Call/WhatsApp: <strong>+91 98228 25558</strong></span>
+    <a href="services.html#calculator">Try EMI Calculator →</a>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="primelogo.jpeg" alt="Prime Financial Solution Logo" class="nav-logo" />
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="services.html">All Products & EMI</a>
+        <a href="#banks">Bank Rates</a>
+        <a href="#advisor">About Advisor</a>
+        <a href="services.html#contact" class="btn-nav-cta">Apply Now</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- 5-Slide Auto-Moving Hero Section + Quick Contact Form -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      
+      <!-- Left: 5-Slide Auto Carousel -->
+      <div class="slider-wrapper">
+        <div class="slider-track" id="heroSlider">
+          <div class="slide slide-1">
+            <span class="badge">Home Loans</span>
+            <h1>Your Dream Home is Closer Than You Think</h1>
+            <p>Get Home Loans up to ₹3 Crore* with competitive interest rates, quick sanction, and minimal documentation.</p>
+            <a href="services.html#products" class="btn btn-orange">Explore Home Loans</a>
+          </div>
+          <div class="slide slide-2">
+            <span class="badge">Personal Loans</span>
+            <h1>Instant Funds for Every Life Milestone</h1>
+            <p>Flexible personal loans for weddings, travel, medical needs, or home renovation with fast disbursal.</p>
+            <a href="#quick-form" class="btn btn-orange">Check Eligibility</a>
+          </div>
+          <div class="slide slide-3">
+            <span class="badge">Business Loans</span>
+            <h1>Fuel Your Business Growth Without Delays</h1>
+            <p>Collateral-free business loans and working capital tailored for shops, SMEs, and entrepreneurs.</p>
+            <a href="services.html#products" class="btn btn-orange">Grow Your Business</a>
+          </div>
+          <div class="slide slide-4">
+            <span class="badge">Loan Against Property</span>
+            <h1>Unlock the Value of Your Property</h1>
+            <p>Low-interest Loan Against Property (LAP) for residential or commercial assets with longer tenures.</p>
+            <a href="#quick-form" class="btn btn-orange">Get Best Offer</a>
+          </div>
+          <div class="slide slide-5">
+            <span class="badge">Credit Cards & CIBIL</span>
+            <h1>Upgrade the Way You Spend & Save</h1>
+            <p>Compare top reward credit cards and get expert guidance to maintain a healthy credit score.</p>
+            <a href="services.html#products" class="btn btn-orange">View Credit Cards</a>
+          </div>
+        </div>
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+
+      <!-- Right: Custom Quick Contact Form (Direct to WhatsApp) -->
+      <div class="quick-form-card" id="quick-form">
+        <h3>Quick Loan Enquiry</h3>
+        <p class="form-sub">Get a free callback from Mohd Umar Sayeed Ahmed</p>
+        <form id="whatsappForm">
+          <input type="text" id="custName" placeholder="Your Full Name" required />
+          <input type="tel" id="custPhone" placeholder="Mobile Number (10 digits)" pattern="[0-9]{10}" required />
+          <select id="custProduct" required>
+            <option value="">Select Financial Product</option>
+            <option value="Home Loan">Home Loan</option>
+            <option value="Personal Loan">Personal Loan</option>
+            <option value="Business Loan">Business Loan</option>
+            <option value="Loan Against Property">Loan Against Property</option>
+            <option value="Car Loan">Car Loan</option>
+            <option value="Education Loan">Education Loan</option>
+            <option value="Credit Card">Credit Card</option>
+            <option value="Mutual Funds / SIP">Mutual Funds / SIP</option>
+          </select>
+          <input type="number" id="custAmount" placeholder="Approx. Loan Amount (₹)" />
+          <button type="submit" class="btn btn-whatsapp full-width">
+            Get Instant Quote on WhatsApp
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Continuous Auto-Moving Bank Partners & Indicative ROI Marquee -->
+  <section class="banks-section" id="banks">
+    <div class="container">
+      <div class="section-head center">
+        <h2>Leading Banks & Indicative Interest Rates</h2>
+        <p>Compare partner banks. Rates are indicative starting ROI* and vary by profile, CIBIL score, and current bank policies.</p>
+      </div>
+    </div>
+    <div class="marquee-container">
+      <div class="marquee-track" id="bankMarquee">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Grid (Inspired by Urban Money layout, brighter theme) -->
+  <section class="products-section">
+    <div class="container">
+      <div class="section-head center">
+        <h2>Find the Right <span class="text-orange">Financial Product</span></h2>
+        <p>Simple, transparent, and fast application process handled end-to-end.</p>
+      </div>
+      <div class="product-grid">
+        <div class="p-card">
+          <div class="p-tag tag-blue">Quick Sanction</div>
+          <h3>Home Loan</h3>
+          <p>Buy a new house, construct, or transfer your existing loan for lower EMIs.</p>
+          <button class="btn-outline-blue" onclick="prefillProduct('Home Loan')">Apply Now ></button>
+        </div>
+        <div class="p-card">
+          <div class="p-tag tag-orange">Quick Disbursal</div>
+          <h3>Personal Loan</h3>
+          <p>Unsecured funding with minimal paperwork and flexible repayment tenure.</p>
+          <button class="btn-outline-blue" onclick="prefillProduct('Personal Loan')">Apply Now ></button>
+        </div>
+        <div class="p-card">
+          <div class="p-tag tag-blue">SME Special</div>
+          <h3>Business Loan</h3>
+          <p>Expand inventory, buy machinery, or manage cash flow effortlessly.</p>
+          <button class="btn-outline-blue" onclick="prefillProduct('Business Loan')">Apply Now ></button>
+        </div>
+        <div class="p-card">
+          <div class="p-tag tag-orange">Low ROI</div>
+          <h3>Loan Against Property</h3>
+          <p>High-value secured loans against residential or commercial properties.</p>
+          <button class="btn-outline-blue" onclick="prefillProduct('Loan Against Property')">Apply Now ></button>
+        </div>
+        <div class="p-card">
+          <div class="p-tag tag-blue">Top Rewards</div>
+          <h3>Credit Cards</h3>
+          <p>Global acceptance, travel perks, cashback, and accelerated rewards.</p>
+          <button class="btn-outline-blue" onclick="prefillProduct('Credit Card')">Explore ></button>
+        </div>
+        <div class="p-card">
+          <div class="p-tag tag-orange">New</div>
+          <h3>Mutual Funds & Car Loan</h3>
+          <p>Start wealth creation with SIPs or drive home your dream car today.</p>
+          <a href="services.html#products" class="btn-outline-blue">Explore All ></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Advisor Spotlight (Best Placement for umer.jpeg) -->
+  <section class="advisor-section" id="advisor">
+    <div class="container advisor-card">
+      <div class="advisor-img-box">
+        <img src="umer.jpeg" alt="Mohd Umar Sayeed Ahmed - Prime Financial Solution" class="advisor-photo" />
+      </div>
+      <div class="advisor-info">
+        <span class="badge-blue">Your Trusted Loan Advisor</span>
+        <h2>Mohd Umar Sayeed Ahmed</h2>
+        <p class="advisor-role">Founder • Prime Financial Solution</p>
+        <p>
+          Navigating bank paperwork and comparing hidden charges can be overwhelming. I help individuals and business owners in Ambernath, Ulhasnagar, and Thane get the right loan from the right bank—fast, transparently, and at competitive rates.
+        </p>
+        <div class="advisor-details">
+          <p><strong>Office:</strong> B-1, Gr Floor, Kailash Plaza, Matka Chowk, Old Bhende Pada, Ambernath West - 421501</p>
+          <p><strong>WhatsApp / Call:</strong> <a href="tel:+919822825558">+91 98228 25558</a></p>
+        </div>
+        <div class="advisor-actions">
+          <a href="https://wa.me/919822825558?text=Hello%20Umar%20Sir,%20I%20would%20like%20to%20inquire%20about%20a%20loan." target="_blank" class="btn btn-whatsapp">Chat on WhatsApp</a>
+          <a href="services.html#contact" class="btn btn-blue">Visit Office / Contact</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="primelogo.jpeg" alt="Prime Financial Solution" class="footer-logo" />
+        <p>Your trusted partner for Home Loans, Personal Loans, Business Loans, LAP, and Credit Cards in Ambernath West.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">All Products</a></li>
+          <li><a href="services.html#calculator">EMI Calculator</a></li>
+          <li><a href="services.html#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Office</h4>
+        <p>Prime Financial Solution<br>
+        B-1, Gr Floor, Kailash Plaza,<br>
+        Matka Chowk, Old Bhende Pada,<br>
+        Ambernath West - 421501</p>
+        <p><strong>WhatsApp:</strong> +91 98228 25558</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Prime Financial Solution. All Rights Reserved. | *Interest rates shown are indicative and subject to bank terms.
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919822825558?text=Hi%20Prime%20Financial%20Solution,%20I%20need%20help%20with%20a%20loan." class="floating-wa" target="_blank" title="Chat on WhatsApp">
+    WhatsApp
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>
