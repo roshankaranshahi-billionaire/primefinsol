@@ -34,15 +34,15 @@ if (sliderTrack && dotsWrap) {
 
 // Continuous Bank Partner Marquee (Indicative Starting ROI - update anytime)
 const banks = [
-  { name: "SBI", roi: "Indicative: 8.50%* p.a." },
-  { name: "HDFC Bank", roi: "Indicative: 8.75%* p.a." },
-  { name: "ICICI Bank", roi: "Indicative: 8.75%* p.a." },
-  { name: "Axis Bank", roi: "Indicative: 8.75%* p.a." },
-  { name: "Kotak Mahindra", roi: "Indicative: 8.70%* p.a." },
-  { name: "Bank of Baroda", roi: "Indicative: 8.40%* p.a." },
-  { name: "PNB", roi: "Indicative: 8.45%* p.a." },
-  { name: "IDFC FIRST", roi: "Indicative: 9.00%* p.a." },
-  { name: "Bajaj Finserv", roi: "Indicative: 8.85%* p.a." }
+  { name: "SBI", roi: "Indicative: 7.50% - 8.80%* p.a." },
+  { name: "HDFC Bank", roi: "Indicative: 8.10% - 13.45%* p.a." },
+  { name: "ICICI Bank", roi: "Indicative:8.50% - 11.95%* p.a." },
+  { name: "Axis Bank", roi: "Indicative: 8.00% - 9.10%* p.a." },
+  { name: "Kotak Mahindra", roi: "Indicative: 7.76% - 8.20%* p.a." },
+  { name: "Bank of Baroda", roi: "Indicative: 7.90%* onwards p.a." },
+  { name: "PNB", roi: "Indicative: 8.50%* p.a onwards." },
+  { name: "IDFC FIRST", roi: "Indicative: 7.75%* p.a onwards." },
+  { name: "Bajaj Finserv", roi: "Indicative: 8.20%* - 8.70%* p.a." }
 ];
 
 const marquee = document.getElementById("bankMarquee");
