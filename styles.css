@@ -58,6 +58,19 @@ a { text-decoration: none; color: inherit; }
 .slide-3 { background: #003B8E url("assets/slide3.png") center 18% / cover no-repeat !important; }
 .slide-4 { background: #1E3A8A url("assets/slide4.png") center 18% / cover no-repeat !important; }
 .slide-5 { background: linear-gradient(135deg, #0047AB, #FF6B00); }
+.slide::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(6, 24, 62, 0.84) 0%,
+    rgba(6, 24, 62, 0.30) 42%,
+    rgba(6, 24, 62, 0) 75%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
 
 .slide-content {
   position: relative;
@@ -159,6 +172,9 @@ a { text-decoration: none; color: inherit; }
   box-shadow: 0 6px 20px rgba(37,211,102,0.4); z-index: 1000;
 }
 .floating-wa:hover { transform: translateY(-2px); }
+.hero-grid > *, .calc-card > *, .footer-grid > * { min-width: 0; }
+.nav-logo { max-width: 160px; }
+.footer-logo { width: auto; max-width: 100%; object-fit: contain; }
 
 /* Mobile Responsive */
 @media (max-width: 860px) {
