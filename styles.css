@@ -162,15 +162,18 @@ a { text-decoration: none; color: inherit; }
 
 /* Mobile Responsive */
 @media (max-width: 860px) {
+  .hero-grid, .advisor-card, .calc-card { grid-template-columns: 1fr; }
+  .nav-links { display: none; position: absolute; top: 74px; left: 0; width: 100%; background: var(--white); flex-direction: column; padding: 20px; box-shadow: 0 8px 20px rgba(0,0,0,0.08); }
+  .nav-links.open { display: flex; max-height: calc(100vh - 74px); overflow-y: auto; }
+  .hamburger { display: block; }
   .slider-wrapper { min-height: 380px; }
-  .slide-content { padding: 20px 18px 40px; gap: 6px; }
-  .slide-content h1, .slide-content p { text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55); }
   .slide h1 { font-size: 1.4rem; }
 }
 
 @media (max-width: 480px) {
-  .slider-wrapper { min-height: 410px; }
-  .slide-content { padding: 20px 16px 46px; }
+  .slider-wrapper { min-height: 400px; }
+  .slide-content { padding: 24px 16px 42px; }
   .slide h1 { font-size: 1.25rem; }
-  .slide p { font-size: 0.9rem; line-height: 1.35; }
+  .floating-wa { padding: 10px 16px; font-size: 0.9rem; bottom: 14px; right: 14px; }
+  .footer { padding-bottom: 76px; }
 }
